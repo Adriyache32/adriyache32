@@ -44,8 +44,8 @@
 
 | Proyecto | Descripción | Stack | Impacto |
 |----------|-------------|-------|---------|
+| 📌 **[clawd-desktop](https://github.com/Adriyache32/clawd-desktop)** | Clawd, la mascota de Claude Code, viva en tu escritorio: IA local (Ollama), voz, 19+ modelos, plugins | Python · GTK · Ollama | v1.0.0 · Offline-first |
 | 📌 **[dondefelipe](https://github.com/Adriyache32/dondefelipe)** | Sitio educativo gamificado: economía (Hipopesos), mercado, ruleta, bolsa, panel docente | HTML/JS/Firebase | 500+ estudiantes · Auditoría seguridad 2026 |
-| 📌 **[ollama-desktop-pet](https://github.com/Adriyache32/ollama-desktop-pet)** | Mascota de escritorio con IA local (Ollama), voz, 19+ modelos, plugins | Python · GTK · Ollama | v1.0.0 · Offline-first |
 | 📌 **[ai-cli-launcher](https://github.com/Adriyache32/ai-cli-launcher)** | Menú interactivo 19+ IAs para programar, 7 versiones multiplataforma | Python · Tkinter/CustomTkinter | 7 builds · Auto-updater |
 | 📌 **[mc-server-monitor](https://github.com/Adriyache32/mc-server-monitor)** | Panel monitoreo/admin servidores Minecraft (RCON + GUI + Terminal) | Python · Textual/Asyncio | 500+ descargas · Docker |
 | 📌 **[MojoLauncher](https://github.com/Adriyache32/MojoLauncher)** | Launcher Minecraft Java para Android (fork PojavLauncher), 2GB RAM min | Java · Kotlin · Gradle | Android CI · Releases |
@@ -79,7 +79,7 @@
 
 - 🥇 **Primer proyecto educativo en producción** con 500+ usuarios diarios (dondefelipe)
 - 🔒 **Auditoría de seguridad completa** documentada (reglas Firestore atómicas, ops counter)
-- 🤖 **IA 100% local** en ollama-desktop-pet — cero llamadas a API externas
+- 🤖 **IA 100% local** en clawd-desktop — cero llamadas a API externas
 - 📱 **Minecraft Java en Android** optimizado para 2GB RAM (MojoLauncher)
 - 🛡️ **Herramienta de seguridad móvil** con análisis de riesgo (android-unlock-toolkit)
 
@@ -89,7 +89,7 @@
 
 - **Issues/PRs bienvenidos** en todos los repos principales
 - **Security**: Ver [SECURITY.md](https://github.com/Adriyache32/.github/blob/main/SECURITY.md) en cada repo
-- **Discusiones**: GitHub Discussions activado en `dondefelipe`, `ollama-desktop-pet`, `ai-cli-launcher`
+- **Discusiones**: GitHub Discussions activado en `dondefelipe`, `clawd-desktop`, `ai-cli-launcher`
 - **Código de conducta**: [Contributor Covenant](https://www.contributor-covenant.org/) en todos los repos
 
 ---
