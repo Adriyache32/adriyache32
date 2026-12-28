@@ -95,6 +95,6 @@
 ---
 
 <div align="center">
-  <sub>Actualizado automáticamente • Último commit: 7698c2a chore: auto-update profile README [skip ci]
+  <sub>Actualizado automáticamente • Último commit: 42aabd1 Restore clawd-desktop name
   <a href="https://github.com/Adriyache32/Adriyache32/blob/main/.github/workflows/update-readme.yml">Ver workflow</a></sub>
 </div>
