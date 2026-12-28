@@ -1,6 +1,7 @@
 <!-- 
-  GENERADO AUTOMÁTICAMENTE — NO EDITAR A MANO
-  Actualizado por .github/workflows/update-readme.yml cada 6h
+  README del perfil
+  Las secciones entre marcadores RECENT las actualiza .github/workflows/update-readme.yml cada 6h.
+  El resto se edita a mano.
   Última actualización: 2026-12-28
 -->
 
@@ -40,14 +41,14 @@
 
 ---
 
-### 📌 Proyectos destacados (auto-sync desde pinned repos)
+### 📌 Proyectos destacados
 
 | Proyecto | Descripción | Stack | Impacto |
 |----------|-------------|-------|---------|
-| 📌 **[clawd-desktop](https://github.com/Adriyache32/clawd-desktop)** | Clawd, la mascota de Claude Code, viva en tu escritorio: IA local (Ollama), voz, 19+ modelos, plugins | Python · GTK · Ollama | v1.0.0 · Offline-first |
+| 📌 **[clawd-desktop](https://github.com/Adriyache32/clawd-desktop)** | Clawd, la mascota de Claude Code, viva en tu escritorio: IA local (Ollama), voz, 19+ modelos, plugins | Python · GTK · Ollama | [v6.4.0](https://github.com/Adriyache32/clawd-desktop/releases/latest) · Offline-first |
 | 📌 **[dondefelipe](https://github.com/Adriyache32/dondefelipe)** | Sitio educativo gamificado: economía (Hipopesos), mercado, ruleta, bolsa, panel docente | HTML/JS/Firebase | 500+ estudiantes · Auditoría seguridad 2026 |
 | 📌 **[ai-cli-launcher](https://github.com/Adriyache32/ai-cli-launcher)** | Menú interactivo 19+ IAs para programar, 7 versiones multiplataforma | Python · Tkinter/CustomTkinter | 7 builds · Auto-updater |
-| 📌 **[mc-server-monitor](https://github.com/Adriyache32/mc-server-monitor)** | Panel monitoreo/admin servidores Minecraft (RCON + GUI + Terminal) | Python · Textual/Asyncio | 500+ descargas · Docker |
+| 📌 **[mc-server-monitor](https://github.com/Adriyache32/mc-server-monitor)** | Panel de escritorio para monitorear servidores Minecraft por RCON, con detector de comandos sospechosos | Python · Tkinter · RCON | Sin dependencias · Tests + CI |
 | 📌 **[MojoLauncher](https://github.com/Adriyache32/MojoLauncher)** | Launcher Minecraft Java para Android (fork PojavLauncher), 2GB RAM min | Java · Kotlin · Gradle | Android CI · Releases |
 | 📌 **[android-unlock-toolkit](https://github.com/Adriyache32/android-unlock-toolkit)** | Universal Phone Root/Unlock (ADB/Fastboot) Linux/Windows · UI GitHub Dark | Python · HTML/JS | MIT · Análisis riesgo |
 | 📌 **[opencode-mobile](https://github.com/Adriyache32/opencode-mobile)** | Controla OpenCode desde el teléfono: PWA segura + backend + agente en el PC (no oficial) | TypeScript · PWA · Docker | MIT · CI |
@@ -66,6 +67,19 @@
 | **☁️ Infra / DevOps** | GitHub Actions, GitHub Pages, Dependabot, Renovate, Trivy, Cosign |
 
 ---
+
+### 🔥 En qué estoy trabajando
+
+<!-- RECENT_START -->
+| Repo | Último push | ⭐ | Último release |
+|---|---|---|---|
+| [mc-server-monitor](https://github.com/Adriyache32/mc-server-monitor) | 2026-12-28 | 1 | [v2.0](https://github.com/Adriyache32/mc-server-monitor/releases/tag/v2.0) |
+| [opencode-mobile](https://github.com/Adriyache32/opencode-mobile) | 2026-12-28 | 1 | [v0.5.0](https://github.com/Adriyache32/opencode-mobile/releases/tag/v0.5.0) |
+| [android-unlock-toolkit](https://github.com/Adriyache32/android-unlock-toolkit) | 2026-12-28 | 2 | — |
+| [ai-cli-launcher](https://github.com/Adriyache32/ai-cli-launcher) | 2026-12-28 | 1 | [v2.19.v](https://github.com/Adriyache32/ai-cli-launcher/releases/tag/v2.19.v) |
+| [clawd-desktop](https://github.com/Adriyache32/clawd-desktop) | 2026-12-28 | 1 | [v6.4.0](https://github.com/Adriyache32/clawd-desktop/releases/tag/v6.4.0) |
+| [Adriyache32.github.io](https://github.com/Adriyache32/Adriyache32.github.io) | 2026-12-28 | 1 | — |
+<!-- RECENT_END -->
 
 ### 📈 Actividad reciente
 
@@ -95,6 +109,5 @@
 ---
 
 <div align="center">
-  <sub>Actualizado automáticamente • Último commit: 42aabd1 Restore clawd-desktop name
-  <a href="https://github.com/Adriyache32/Adriyache32/blob/main/.github/workflows/update-readme.yml">Ver workflow</a></sub>
+  <sub>Secciones dinámicas actualizadas por <a href="https://github.com/Adriyache32/Adriyache32/blob/main/.github/workflows/update-readme.yml">este workflow</a></sub>
 </div>
