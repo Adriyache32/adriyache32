@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="170" viewBox="0 0 720 170" role="img" aria-label="Estadísticas de Adriyache32">
+<rect width="720" height="170" rx="12" fill="#1a1b26"/>
+<style>text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;fill:#c0caf5}.n{font-size:30px;font-weight:700;fill:#bb9af7}.l{font-size:13px;fill:#a9b1d6}.t{font-size:15px;font-weight:600;fill:#7aa2f7}</style>
+<text x="24" y="34" class="t">Estadísticas</text>
+<text x="24" y="92" class="n">10</text>
+<text x="24" y="114" class="l">repos propios</text>
+<text x="134" y="92" class="n">10</text>
+<text x="134" y="114" class="l">estrellas</text>
+<text x="244" y="92" class="n">7</text>
+<text x="244" y="114" class="l">seguidores</text>
+<text x="380" y="34" class="t">Lenguajes más usados</text>
+<rect x="380.0" y="48" width="131.6" height="10" fill="#e34c26"/>
+<rect x="511.6" y="48" width="110.0" height="10" fill="#3572A5"/>
+<rect x="621.6" y="48" width="34.7" height="10" fill="#f1e05a"/>
+<rect x="656.3" y="48" width="15.0" height="10" fill="#89e051"/>
+<rect x="671.3" y="48" width="13.4" height="10" fill="#3178c6"/>
+<rect x="684.6" y="48" width="8.0" height="10" fill="#663399"/>
+<circle cx="386" cy="80" r="6" fill="#e34c26"/>
+<text x="398" y="84" class="l">HTML 41.6%</text>
+<circle cx="546" cy="80" r="6" fill="#3572A5"/>
+<text x="558" y="84" class="l">Python 34.8%</text>
+<circle cx="386" cy="108" r="6" fill="#f1e05a"/>
+<text x="398" y="112" class="l">JavaScript 11.0%</text>
+<circle cx="546" cy="108" r="6" fill="#89e051"/>
+<text x="558" y="112" class="l">Shell 4.7%</text>
+<circle cx="386" cy="136" r="6" fill="#3178c6"/>
+<text x="398" y="140" class="l">TypeScript 4.2%</text>
+<circle cx="546" cy="136" r="6" fill="#663399"/>
+<text x="558" y="140" class="l">CSS 2.5%</text>
+</svg>

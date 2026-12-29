@@ -2,7 +2,7 @@
   README del perfil
   Las secciones entre marcadores RECENT las actualiza .github/workflows/update-readme.yml cada 6h.
   El resto se edita a mano.
-  Última actualización: 2026-12-28
+  Última actualización: 2026-12-29
 -->
 
 <div align="center">
@@ -27,16 +27,11 @@
 ### 📊 Stats en vivo
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adriyache32&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adriyache32&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="https://github.com/Adriyache32/Adriyache32/raw/main/assets/stats.svg" width="720" alt="Repos, estrellas, seguidores y lenguajes más usados de Adriyache32" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adriyache32&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Adriyache32&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&margin-h=4" alt="Trophies" />
 </p>
 
 ---
@@ -73,11 +68,11 @@
 <!-- RECENT_START -->
 | Repo | Último push | ⭐ | Último release |
 |---|---|---|---|
-| [mc-server-monitor](https://github.com/Adriyache32/mc-server-monitor) | 2026-12-28 | 1 | [v2.0](https://github.com/Adriyache32/mc-server-monitor/releases/tag/v2.0) |
+| [android-unlock-toolkit](https://github.com/Adriyache32/android-unlock-toolkit) | 2026-12-29 | 2 | — |
+| [mc-server-monitor](https://github.com/Adriyache32/mc-server-monitor) | 2026-12-29 | 1 | [v2.0](https://github.com/Adriyache32/mc-server-monitor/releases/tag/v2.0) |
+| [clawd-desktop](https://github.com/Adriyache32/clawd-desktop) | 2026-12-29 | 1 | [v6.6.1](https://github.com/Adriyache32/clawd-desktop/releases/tag/v6.6.1) |
 | [opencode-mobile](https://github.com/Adriyache32/opencode-mobile) | 2026-12-28 | 1 | [v0.5.0](https://github.com/Adriyache32/opencode-mobile/releases/tag/v0.5.0) |
-| [android-unlock-toolkit](https://github.com/Adriyache32/android-unlock-toolkit) | 2026-12-28 | 2 | — |
 | [ai-cli-launcher](https://github.com/Adriyache32/ai-cli-launcher) | 2026-12-28 | 1 | [v2.19.v](https://github.com/Adriyache32/ai-cli-launcher/releases/tag/v2.19.v) |
-| [clawd-desktop](https://github.com/Adriyache32/clawd-desktop) | 2026-12-28 | 1 | [v6.4.0](https://github.com/Adriyache32/clawd-desktop/releases/tag/v6.4.0) |
 | [Adriyache32.github.io](https://github.com/Adriyache32/Adriyache32.github.io) | 2026-12-28 | 1 | — |
 <!-- RECENT_END -->
 
