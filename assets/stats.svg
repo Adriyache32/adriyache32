@@ -9,16 +9,16 @@
 <text x="244" y="92" class="n">7</text>
 <text x="244" y="114" class="l">seguidores</text>
 <text x="380" y="34" class="t">Lenguajes más usados</text>
-<rect x="380.0" y="48" width="131.6" height="10" fill="#e34c26"/>
-<rect x="511.6" y="48" width="110.0" height="10" fill="#3572A5"/>
-<rect x="621.6" y="48" width="34.7" height="10" fill="#f1e05a"/>
-<rect x="656.3" y="48" width="15.0" height="10" fill="#89e051"/>
+<rect x="380.0" y="48" width="131.4" height="10" fill="#e34c26"/>
+<rect x="511.4" y="48" width="110.4" height="10" fill="#3572A5"/>
+<rect x="621.7" y="48" width="34.6" height="10" fill="#f1e05a"/>
+<rect x="656.3" y="48" width="14.9" height="10" fill="#89e051"/>
 <rect x="671.3" y="48" width="13.4" height="10" fill="#3178c6"/>
 <rect x="684.6" y="48" width="8.0" height="10" fill="#663399"/>
 <circle cx="386" cy="80" r="6" fill="#e34c26"/>
 <text x="398" y="84" class="l">HTML 41.6%</text>
 <circle cx="546" cy="80" r="6" fill="#3572A5"/>
-<text x="558" y="84" class="l">Python 34.8%</text>
+<text x="558" y="84" class="l">Python 34.9%</text>
 <circle cx="386" cy="108" r="6" fill="#f1e05a"/>
 <text x="398" y="112" class="l">JavaScript 11.0%</text>
 <circle cx="546" cy="108" r="6" fill="#89e051"/>
